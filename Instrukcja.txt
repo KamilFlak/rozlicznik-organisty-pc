@@ -1,0 +1,51 @@
+﻿ROZLICZNIK ORGANISTY • PC • 1.6.2
+
+Uruchomienie
+Zamknij poprzednią wersję. Rozpakuj ZIP i uruchom Rozlicznik Organisty.exe.
+Program działa lokalnie i wymaga systemu Windows 10 lub 11 z .NET Framework
+4.8 lub 4.8.1. Plik EXE nie ma cyfrowego podpisu wydawcy.
+
+Dotychczasowe dane
+Na tym samym koncie użytkownika aplikacja wczyta dotychczasowe wpisy
+z wersji PC jako pierwszą stronę. Przed aktualizacją możesz skopiować
+folder z danymi. Nie uruchamiaj starszej wersji po utworzeniu nowych stron,
+bo nie obsługuje ona zapisu wielu rozliczeń. Dane z Maca są niezależne.
+
+Strony rozliczeń
+Kliknij nazwę rozliczenia nad tabelą, aby rozwinąć listę stron.
+Bieżąca strona jest oznaczona haczykiem. Do zmiany strony możesz też
+użyć strzałek po obu stronach listy.
+„+ Nowa strona” tworzy pustą tabelę. „Zmień nazwę” zachowuje wpisy.
+Każda strona ma osobne wpisy, sumy, wydruk i eksport. Ostatnio otwarta
+strona zostanie przywrócona po ponownym uruchomieniu programu.
+
+Rozlicznik Organisty → Preferencje (Ctrl + przecinek)
+Po lewej wybierz kategorię. Możesz zmienić dane organisty, logo, motyw
+i wyrównanie nagłówków oraz poszczególnych kolumn w tabeli i na wydruku.
+Wybierz nazwę motywu lub kliknij jedną z jego próbek kolorów.
+Kolory i ikony głównego okna zmienią się od razu w ramach podglądu.
+„Zapisz” zatwierdza zmiany we wszystkich kategoriach. „Anuluj” oraz
+zamknięcie okna odrzucają zmiany. Ustawienia i cennik są wspólne dla stron.
+
+Wydruk i eksport
+Kliknij „Wydrukuj”, wybierz daty i „Dalej”. Obie daty należą do okresu.
+W oknie drukowania wybierz drukarkę i liczbę kopii. W „Podglądzie wydruku”
+możesz drukować lub zapisać wszystkie strony do jednego PDF bądź do JPG.
+PDF zawiera obrazy stron A4 w jakości 300 dpi. Przy kilku stronach JPG
+wskaż miejsce utworzenia folderu z numerowanymi plikami.
+Przycisk „Eksport CSV” zapisuje tabelę z aktywnej strony.
+
+Kopia zapasowa
+Po zamknięciu programu skopiuj cały folder z danymi. Wklej w pasek adresu
+Eksploratora plików poniższą ścieżkę i naciśnij Enter.
+%LOCALAPPDATA%\Rozlicznik Organisty
+Dane.xml zawiera bieżące rozliczenia i preferencje. Dane.xml.bak to poprzedni
+zapis. CSV, PDF i JPG nie zastępują kopii zapasowej.
+
+Zaznaczanie wpisów
+Kliknij pierwszy wpis i z przytrzymanym Shift kliknij ostatni.
+Ctrl pozwala zaznaczyć pojedyncze wpisy. Kliknij Usuń i sprawdź liczbę
+oraz łączną kwotę przed potwierdzeniem.
+
+Powitanie
+Okno można otworzyć ponownie w menu Rozlicznik Organisty → O autorze.

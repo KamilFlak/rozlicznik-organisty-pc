@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Rozlicznik Organisty</AssemblyName>
+    <UseWindowsForms>true</UseWindowsForms>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <ApplicationIcon>Piano.ico</ApplicationIcon>
+    <ApplicationManifest>Aplikacja.manifest</ApplicationManifest>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Piano.ico" LogicalName="Piano.ico" />
+    <EmbeddedResource Include="Ikony.png" LogicalName="Ikony.png" />
+    <EmbeddedResource Include="Kamil.png" LogicalName="Kamil.png" />
+  </ItemGroup>
+</Project>
